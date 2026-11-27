@@ -1,63 +1,55 @@
-# Hi there 👋
+# Hi, I'm Vladyslav Kuchmenko 👋
 
-I'm Vladyslav Kuchmenko, a frontend developer at Durcal.
+**Lead Frontend & Product Engineer** with 9+ years of experience designing, migrating, and scaling high-performance web ecosystems—from public-facing platforms (**Astro**, **Next.js**) to complex enterprise backoffices (**Angular**, **TypeScript**).
 
-## 🔭 I’m currently working on ...
+---
 
-- Developing web applications using NextJS framework and Backend for Frontend APIs
-- Designing and implementing user interfaces using HTML, CSS and JavaScript
-- Collaborating with backend developers and product managers to ensure quality and functionality of web products
-- Testing and debugging web applications using tools like Storybook, React testing library and Zepelin
-- Mentoring junior developers and providing feedback and guidance
+## 🔭 Currently Leading at [Durcal](https://durcal.com)
 
-## 🌱 I’m currently learning ...
+- **End-to-End Frontend Architecture:** Owning technical direction and architecture across public web properties and internal management platforms.
+- **Strategic Stack Migrations:** Led the migration of corporate web properties from Gatsby to **Astro**, improving page load performance, Core Web Vitals, build times, and Developer Experience (DX).
+- **Backoffice Modernization:** Spearheaded a new internal backoffice in modern **Angular** with modular design patterns and scalable state management.
+- **AI-Augmented Engineering & TDD:** Combining strict Test-Driven Development (TDD) with structured agentic workflows (**Claude Code**, **MCP**, **GentleAI**) to accelerate delivery without compromising reliability.
 
-- Advanced TypeScript features and best practices
-- DDD with framwork of NextJS
-- TDD on frontend
+---
 
-## 🌐 Portfolio projects
-- CryptoBank: is a web application that displays a list of accounts with their balances and balances available in BTC (bitcoin) and its equivalent in dollars. CryptoBank uses cutting-edge technologies such as Angular and NestJS. CryptoBank aims to be an innovative and disruptive solution for the financial sector, offering its clients a more accessible, flexible and profitable alternative to traditional banks.
-  - [View Project](https://crypto-bank-five.vercel.app)
-  - [View Github Project](https://github.com/vladern/crypto-bank)
-- MemoryGame: This project is a web application that implements a classic memory game. The objective is to find all the pairs of images in a grid of cards shown on the back. The game ends when all pairs have been revealed.
-  - [View Project](https://memory-game-seven-dun.vercel.app)
-  - [View Github Project](https://github.com/vladern/memory-game)
- 
-## 💻 Tech Stack
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="html5" width="45" height="45"/> 
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="css3" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" alt="Sass" width="45" height="45" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-plain.svg" alt="typescript" width="45" height="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="nextjs" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="react" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" alt="angular"  width="45" height="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" alt="jest" width="45" height="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="github" width="45" height="45" />
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-plain-wordmark.svg" alt="nodejs" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-plain.svg" alt="php" width="45" height="45"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/graphql/graphql-plain.svg" alt="graphql" width="45" height="45" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/storybook/storybook-original-wordmark.svg"  alt="storybook" width="60" height="60" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" alt="materialui" width="45" height="45" />
-</div>
+## 🧭 Core Specialization
 
+- **Frontend Architecture:** Pragmatic Modular & Hexagonal (Ports & Adapters) patterns, Core Web Vitals optimization, and scalable state management across **Astro**, **Next.js / React**, and **Angular (2+)**.
+- **AI-Augmented Delivery & Quality:** Strict **TypeScript**, **Vitest / Jest / Testing Library**, **Storybook**, CI/CD pipelines, and deterministic guardrails for AI-assisted coding.
+- **End-to-End Product Delivery:** Bridging UI/UX craft with backend integration (**Java**, **SQL**, **C# / .NET Core**) from product discovery to production.
 
-<div align="center" width="100%">
-  <img width="70%" src="https://streak-stats.demolab.com/?user=vladern&theme=dracula" alt="vladern" />
-  <img width="41%"  src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs?username=vladern&show_icons=true&locale=en&layout=compact&theme=dracula" alt="vladern" />  
-  <img width="49%" padding="0" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=vladern&show_icons=true&locale=en&theme=dracula" alt="vladern" />
-</div>
+---
 
-## 📫 How to reach me ...
+## 🚀 Featured Projects
 
-- Email: vladys.3234@gmail.com
-- LinkedIn: https://www.linkedin.com/in/vladyslav-kuchmenko-🇺🇦-966a82151/
+- **VR Mini-Games Multiplayer (`VRMiniGamesClient` & `VRMiniGameServer`):** Client-server VR architecture built in TypeScript exploring real-time communication beyond conventional web CRUD.
+  - [Client Repository](https://github.com/vladern/VRMiniGamesClient) · [Server Repository](https://github.com/vladern/VRMiniGamesClient)
+- **CryptoBank:** Full-stack financial web application built with **Angular** and **NestJS**, displaying multi-account balances with BTC/USD equivalents.
+  - [Live Demo](https://crypto-bank-five.vercel.app) · [Repository](https://github.com/vladern/crypto-bank)
 
-## ⚡ Fun fact ...
+*(Upcoming: **Frontend Architecture CLI** — interactive TypeScript scaffolder recommending Astro/Next.js/Angular, modular vs. hexagonal structure, and TDD + AI guardrails.)*
 
-- I'm fluent in four languages: Spanish, English, Ukrainian and Calatalan
-- I'm passionate about Virtual Reality and AI
-- I love playing sports like Basketball, Table tennis and Tennis
+---
+
+## 💻 Core Stack
+
+- **Frontend:** TypeScript, JavaScript, Astro, Next.js, React, Angular (2+), RxJS, SCSS, Tailwind CSS, Material UI
+- **Testing & DX:** TDD, Vitest, Jest, Testing Library, Storybook, Git, GitHub Actions
+- **AI Workflows:** Claude Code, Model Context Protocol (MCP), GentleAI
+- **Backend & Data:** SQL, Java, C# / .NET Core
+
+---
+
+## 📫 Connect
+
+- **Email:** vladys.3234@gmail.com
+- **LinkedIn:** [linkedin.com/in/vladyslav-kuchmenko](https://www.linkedin.com/in/vladyslav-kuchmenko-%F0%9F%87%BA%F0%9F%87%A6-966a82151/)
+- **Manfred:** [mnf.red/fc4eeff2-69b5-4cbd-a7fb-69dd1d4ce4d7](https://mnf.red/fc4eeff2-69b5-4cbd-a7fb-69dd1d4ce4d7)
+
+---
+
+## ⚡ Beyond Code
+
+- **Languages:** Spanish (Native), Ukrainian (Native), English (Fluent), Russian (Fluent), Catalan (Fluent)
+- **Interests:** Virtual Reality, AI-augmented developer tooling, basketball, table tennis, and tennis
