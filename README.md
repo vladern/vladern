@@ -23,12 +23,12 @@
 
 ## 🚀 Featured Projects
 
+- **Frontend Architecture CLI (`create-fe-arch`):** Interactive TypeScript CLI (ESM, `@clack/prompts`, Biome, Vitest, GitHub Actions CI) following *Functional Core, Imperative Shell* that recommends and scaffolds modern frontend ecosystems (**Astro**, **Next.js**, **Angular**), **Modular vs. Hexagonal** architectures, and **Low-Token vs. Strict TDD + AI Guardrails** (Claude Code, MCP, GentleAI).
+  - [Repository](https://github.com/vladern/frontend-arch-cli)
 - **VR Mini-Games Multiplayer (`VRMiniGamesClient` & `VRMiniGameServer`):** Client-server VR architecture built in TypeScript exploring real-time communication beyond conventional web CRUD.
-  - [Client Repository](https://github.com/vladern/VRMiniGamesClient) · [Server Repository](https://github.com/vladern/VRMiniGamesClient)
+  - [Client Repository](https://github.com/vladern/VRMiniGamesClient) · [Server Repository](https://github.com/vladern/VRMiniGameServer)
 - **CryptoBank:** Full-stack financial web application built with **Angular** and **NestJS**, displaying multi-account balances with BTC/USD equivalents.
   - [Live Demo](https://crypto-bank-five.vercel.app) · [Repository](https://github.com/vladern/crypto-bank)
-
-*(Upcoming: **Frontend Architecture CLI** — interactive TypeScript scaffolder recommending Astro/Next.js/Angular, modular vs. hexagonal structure, and TDD + AI guardrails.)*
 
 ---
 
