@@ -43,6 +43,7 @@
 
 ## 📫 Connect
 
+- **Web CV:** [vladyslav-kuchmenko.pages.dev](https://vladyslav-kuchmenko.pages.dev/)
 - **Email:** vladys.3234@gmail.com
 - **LinkedIn:** [linkedin.com/in/vladyslav-kuchmenko](https://www.linkedin.com/in/vladyslav-kuchmenko-%F0%9F%87%BA%F0%9F%87%A6-966a82151/)
 - **Manfred:** [mnf.red/fc4eeff2-69b5-4cbd-a7fb-69dd1d4ce4d7](https://mnf.red/fc4eeff2-69b5-4cbd-a7fb-69dd1d4ce4d7)
