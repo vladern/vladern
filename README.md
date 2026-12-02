@@ -25,8 +25,8 @@
 
 - **Frontend Architecture CLI (`create-fe-arch`):** Interactive TypeScript CLI (ESM, `@clack/prompts`, Biome, Vitest, GitHub Actions CI) following *Functional Core, Imperative Shell* that recommends and scaffolds modern frontend ecosystems (**Astro**, **Next.js**, **Angular**), **Modular vs. Hexagonal** architectures, and **Low-Token vs. Strict TDD + AI Guardrails** (Claude Code, MCP, GentleAI).
   - [Repository](https://github.com/vladern/frontend-arch-cli)
-- **VR Mini-Games Multiplayer (`VRMiniGamesClient` & `VRMiniGameServer`):** Modern Angular 19 + Signals arcade client (playable **Neon Tetris** & **Cyber Pong** 1P/2P) connected to a TypeScript **GraphQL Yoga v5** serverless API with leaderboards and multiplayer rooms.
-  - [Live Demo](https://vr-mini-games-client.vercel.app/) · [GraphQL API](https://vr-mini-game-server.vercel.app/graphql) · [Client Repo](https://github.com/vladern/VRMiniGamesClient) · [Server Repo](https://github.com/vladern/VRMiniGameServer)
+- **VR Mini-Games Multiplayer (`VRMiniGamesClient` & `VRMiniGameServer`):** Modern **Angular 19 + Signals + A-Frame WebXR** arcade client (playable **Neon Tetris VR** & **Cyber Pong VR** for VR headsets & PC) connected to a TypeScript **GraphQL Yoga v5** serverless API with leaderboards and multiplayer rooms.
+  - [Live Demo (VR + PC)](https://vr-mini-games-client.vercel.app/) · [GraphQL API](https://vr-mini-game-server.vercel.app/graphql) · [Client Repo](https://github.com/vladern/VRMiniGamesClient) · [Server Repo](https://github.com/vladern/VRMiniGameServer)
 - **CryptoBank:** Full-stack financial web application built with **Angular** and **NestJS**, displaying multi-account balances with BTC/USD equivalents.
   - [Live Demo](https://crypto-bank-five.vercel.app) · [Repository](https://github.com/vladern/crypto-bank)
 
